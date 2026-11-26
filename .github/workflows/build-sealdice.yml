@@ -124,6 +124,11 @@ jobs:
           build-args: |
             BUILD_TYPE=${{ env.BUILD_TYPE }}
             CONFIG_FILE=${{ env.CONFIG_FILE }}
+          # 版本写在镜像上：公寓站的守护进程从容器标签直接读出版本号，
+          # 不必等心跳插件上报、也不靠滚动标签回查
+          labels: |
+            org.opencontainers.image.source=https://github.com/DiceZone/Sealdice-Docker
+            org.opencontainers.image.version=${{ env.COMMIT_TAG }}
           tags: |
             ${{ env.DOCKERHUB_REPO }}:${{ env.MAIN_TAG }}
             ${{ env.DOCKERHUB_REPO }}:${{ env.COMMIT_TAG }}
