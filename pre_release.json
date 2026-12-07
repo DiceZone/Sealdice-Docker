@@ -1,10 +1,10 @@
 {
       "type": "pre-release",
-      "updated_at": "2026-12-06T11:24:39Z",
+      "updated_at": "2026-12-07T12:44:28Z",
       "tag_name": "pre-release",
-      "commit_hash": "2b1c773",
+      "commit_hash": "32ca0f7",
       "downloads": {
-        "linux_amd64": "https://github.com/sealdice/sealdice-build/releases/download/pre-release/sealdice_20261206-2b1c773_linux_amd64.tar.gz",
-        "linux_arm64": "https://github.com/sealdice/sealdice-build/releases/download/pre-release/sealdice_20261206-2b1c773_linux_arm64.tar.gz"
+        "linux_amd64": "https://github.com/sealdice/sealdice-build/releases/download/pre-release/sealdice_20261207-32ca0f7_linux_amd64.tar.gz",
+        "linux_arm64": "https://github.com/sealdice/sealdice-build/releases/download/pre-release/sealdice_20261207-32ca0f7_linux_arm64.tar.gz"
       }
     }
